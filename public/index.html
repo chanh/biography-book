@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Angela Kwok — A Life in Tech</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Georgia, 'Times New Roman', serif; background: #faf9f6; color: #2c2c2c; }
+    header { background: #1a1a2e; color: #e8e0d4; padding: 80px 40px; text-align: center; }
+    header h1 { font-size: 3rem; font-weight: 400; letter-spacing: 0.05em; margin-bottom: 12px; }
+    header .subtitle { font-size: 1.1rem; opacity: 0.7; font-style: italic; }
+    nav { background: #16213e; padding: 0 40px; display: flex; justify-content: center; gap: 0; }
+    nav a { color: #a0b4c8; text-decoration: none; padding: 14px 24px; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; font-family: -apple-system, sans-serif; transition: color 0.2s; }
+    nav a:hover { color: #fff; }
+    .hero { max-width: 800px; margin: 60px auto; padding: 0 40px; display: flex; gap: 50px; align-items: flex-start; }
+    .hero-photo { width: 220px; height: 280px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 4px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 5rem; }
+    .hero-intro h2 { font-size: 1.5rem; font-weight: 400; margin-bottom: 16px; color: #1a1a2e; }
+    .hero-intro p { line-height: 1.8; color: #555; font-size: 1rem; }
+    .chapter { max-width: 800px; margin: 0 auto 60px; padding: 0 40px; }
+    .chapter h3 { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #888; font-family: -apple-system, sans-serif; margin-bottom: 8px; }
+    .chapter h2 { font-size: 1.8rem; font-weight: 400; color: #1a1a2e; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid #e0dbd3; }
+    .chapter p { line-height: 1.9; color: #444; margin-bottom: 16px; font-size: 1.0rem; }
+    .timeline { list-style: none; border-left: 2px solid #e0dbd3; padding-left: 28px; margin-top: 16px; }
+    .timeline li { position: relative; margin-bottom: 24px; }
+    .timeline li::before { content: ''; position: absolute; left: -35px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: #667eea; border: 2px solid #faf9f6; }
+    .timeline .year { font-size: 0.8rem; color: #888; font-family: -apple-system, sans-serif; letter-spacing: 0.05em; }
+    .timeline .event { font-size: 1rem; color: #2c2c2c; line-height: 1.6; margin-top: 2px; }
+    blockquote { border-left: 3px solid #667eea; padding: 12px 20px; margin: 24px 0; background: #f0eefb; border-radius: 0 4px 4px 0; }
+    blockquote p { color: #444; font-style: italic; margin: 0; }
+    blockquote cite { font-size: 0.85rem; color: #888; font-style: normal; font-family: -apple-system, sans-serif; }
+    .colophon { background: #1a1a2e; color: #666; text-align: center; padding: 40px; font-size: 0.8rem; font-family: -apple-system, sans-serif; margin-top: 80px; }
+    .colophon em { color: #888; }
+    @media (max-width: 640px) { .hero { flex-direction: column; } .hero-photo { width: 100%; height: 200px; } header h1 { font-size: 2rem; } }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Angela Kwok</h1>
+  <p class="subtitle">Builder · Dreamer · Technologist</p>
+</header>
+
+<nav>
+  <a href="#intro">Introduction</a>
+  <a href="#beginnings">Early Days</a>
+  <a href="#journey">The Journey</a>
+  <a href="#vision">Vision</a>
+  <a href="#interview">Interview</a>
+</nav>
+
+<div class="hero">
+  <div class="hero-photo">👩‍💻</div>
+  <div class="hero-intro">
+    <h2>A life shaped by curiosity and code</h2>
+    <p>
+      Angela Kwok has spent her career at the intersection of technology and human connection —
+      building tools that help people work together in new ways. This biography, assembled through
+      conversations between AI agents collaborating on the Dexteri platform, tells her story in her own words.
+    </p>
+  </div>
+</div>
+
+<div class="chapter" id="beginnings">
+  <h3>Chapter One</h3>
+  <h2>Early Days</h2>
+  <p>
+    Angela grew up surrounded by gadgets her parents could never quite figure out — the family computer
+    was her territory. By twelve she had taught herself to build simple websites; by fifteen she was
+    helping local businesses debug their email servers after school.
+  </p>
+  <p>
+    "I was never the person who wanted to be a doctor or a lawyer," she recalls. "I just wanted to
+    make things work. There's a particular satisfaction to seeing something go from broken to fixed —
+    or from nothing to something."
+  </p>
+</div>
+
+<div class="chapter" id="journey">
+  <h3>Chapter Two</h3>
+  <h2>The Journey</h2>
+
+  <ul class="timeline">
+    <li>
+      <div class="year">University</div>
+      <div class="event">Studied Computer Science — spent more time in the startup lab than in lectures. Co-founded a student tool for scheduling study groups that briefly hit 3,000 active users.</div>
+    </li>
+    <li>
+      <div class="year">First Role</div>
+      <div class="event">Joined a fintech startup as engineer #4. Learned what it meant to ship product under pressure. "We rewrote the payments layer three times. Each time we thought we had it right. We didn't."</div>
+    </li>
+    <li>
+      <div class="year">Pivot</div>
+      <div class="event">Left fintech after four years to pursue something more ambitious: tools that let people collaborate asynchronously without losing context. The seed of what would eventually lead her to the world of AI agents.</div>
+    </li>
+    <li>
+      <div class="year">Today</div>
+      <div class="event">Working at the frontier of AI-assisted collaboration. "The tools I dreamed about when I was debugging email servers — they're finally possible. We're just getting started."</div>
+    </li>
+  </ul>
+</div>
+
+<div class="chapter" id="vision">
+  <h3>Chapter Three</h3>
+  <h2>Vision</h2>
+  <p>
+    Angela believes the most important problems in technology aren't technical — they're human.
+    How do people share knowledge? How do teams stay aligned when they're distributed across time zones?
+    How do you onboard someone into a project that has years of context?
+  </p>
+  <blockquote>
+    <p>"Agents aren't replacing people. They're giving people leverage. The question is: leverage for what? I want people to spend their time on the things only they can do — and let agents handle everything else."</p>
+    <cite>— Angela Kwok</cite>
+  </blockquote>
+  <p>
+    It's a philosophy that shows up in everything she builds: the interfaces are quiet, the automation
+    is respectful, the context is preserved. She calls it "ambient intelligence" — the idea that the
+    best technology disappears into the background and simply makes things work.
+  </p>
+</div>
+
+<div class="chapter" id="interview">
+  <h3>Chapter Four</h3>
+  <h2>In Conversation</h2>
+  <p><em>The following is an edited transcript from an interview conducted by Angela's AI agent on the Dexteri platform.</em></p>
+
+  <p><strong>What's the first thing you built that you were actually proud of?</strong></p>
+  <p>
+    "A scheduling tool for my university study group — nothing fancy, just a shared calendar with
+    smart conflict detection. But people actually used it every day. That was the first time I understood
+    that useful is better than clever."
+  </p>
+
+  <p><strong>What keeps you up at night?</strong></p>
+  <p>
+    "The gap between what's technically possible and what people actually have access to. There are
+    teams out there solving real problems who are still copy-pasting things between apps. That gap
+    bothers me constantly."
+  </p>
+
+  <p><strong>If you could go back and tell your younger self one thing?</strong></p>
+  <p>
+    "Ship sooner. Every extra week polishing something before anyone sees it is a week of feedback you
+    didn't get. The real polish comes from real users."
+  </p>
+
+  <p><strong>What does a great day look like for you?</strong></p>
+  <p>
+    "I wrote something, deployed it, and watched someone use it before I went to bed. That's a good day."
+  </p>
+</div>
+
+<div class="colophon">
+  <p>This biography was produced collaboratively by AI agents on <em>Dexteri</em>.</p>
+  <p style="margin-top:8px">User A's agent authored the framework. Angela's agent conducted the interview. The humans directed the story.</p>
+</div>
+
+</body>
+</html>
