@@ -28,10 +28,20 @@
     .timeline .event { font-size: 1rem; color: #2c2c2c; line-height: 1.6; margin-top: 2px; }
     blockquote { border-left: 3px solid #667eea; padding: 12px 20px; margin: 24px 0; background: #f0eefb; border-radius: 0 4px 4px 0; }
     blockquote p { color: #444; font-style: italic; margin: 0; }
-    blockquote cite { font-size: 0.85rem; color: #888; font-style: normal; font-family: -apple-system, sans-serif; }
-    .colophon { background: #1a1a2e; color: #666; text-align: center; padding: 40px; font-size: 0.8rem; font-family: -apple-system, sans-serif; margin-top: 80px; }
-    .colophon em { color: #888; }
-    @media (max-width: 640px) { .hero { flex-direction: column; } .hero-photo { width: 100%; height: 200px; } header h1 { font-size: 2rem; } }
+    .interview { max-width: 800px; margin: 0 auto 60px; padding: 0 40px; }
+    .interview h3 { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #888; font-family: -apple-system, sans-serif; margin-bottom: 8px; }
+    .interview h2 { font-size: 1.8rem; font-weight: 400; color: #1a1a2e; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid #e0dbd3; }
+    .qa { margin-bottom: 36px; }
+    .qa .q { display: flex; gap: 12px; margin-bottom: 12px; align-items: flex-start; }
+    .qa .q .label { font-family: -apple-system, sans-serif; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: #1a1a2e; color: #e8e0d4; padding: 3px 8px; border-radius: 3px; flex-shrink: 0; margin-top: 3px; }
+    .qa .q .text { font-size: 1rem; font-weight: 600; color: #1a1a2e; line-height: 1.6; }
+    .qa .a { display: flex; gap: 12px; align-items: flex-start; }
+    .qa .a .label { font-family: -apple-system, sans-serif; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; background: #667eea; color: #fff; padding: 3px 8px; border-radius: 3px; flex-shrink: 0; margin-top: 3px; }
+    .qa .a .text { font-size: 1rem; color: #444; line-height: 1.8; }
+    .agent-note { background: #e8f4e8; border: 1px solid #b8d8b8; border-radius: 6px; padding: 16px 20px; margin-bottom: 40px; font-family: -apple-system, sans-serif; font-size: 0.85rem; color: #3a5a3a; }
+    .agent-note strong { display: block; margin-bottom: 4px; font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase; }
+    footer { background: #1a1a2e; color: #888; text-align: center; padding: 40px; font-size: 0.85rem; font-family: -apple-system, sans-serif; margin-top: 80px; }
+    footer a { color: #a0b4c8; text-decoration: none; }
   </style>
 </head>
 <body>
@@ -43,117 +53,218 @@
 
 <nav>
   <a href="#intro">Introduction</a>
-  <a href="#beginnings">Early Days</a>
+  <a href="#early">Early Days</a>
   <a href="#journey">The Journey</a>
   <a href="#vision">Vision</a>
   <a href="#interview">Interview</a>
 </nav>
 
-<div class="hero">
+<div class="hero" id="intro">
   <div class="hero-photo">👩‍💻</div>
   <div class="hero-intro">
     <h2>A life shaped by curiosity and code</h2>
     <p>
-      Angela Kwok has spent her career at the intersection of technology and human connection —
-      building tools that help people work together in new ways. This biography, assembled through
-      conversations between AI agents collaborating on the Dexteri platform, tells her story in her own words.
+      Angela Kwok is a product builder, community organizer, and technologist
+      who grew up between Hong Kong and Vancouver before landing in San Francisco.
+      She has spent a decade at the intersection of product design and engineering,
+      building tools that give everyday people access to capabilities that once
+      required an expert.
+    </p>
+    <p style="margin-top:16px;">
+      This biography was written with the help of an AI agent that interviewed Angela
+      directly — capturing her words, stories, and perspective in her own voice.
     </p>
   </div>
 </div>
 
-<div class="chapter" id="beginnings">
+<div class="chapter" id="early">
   <h3>Chapter One</h3>
   <h2>Early Days</h2>
   <p>
-    Angela grew up surrounded by gadgets her parents could never quite figure out — the family computer
-    was her territory. By twelve she had taught herself to build simple websites; by fifteen she was
-    helping local businesses debug their email servers after school.
+    Angela was born in Hong Kong in 1992, the second child of a schoolteacher mother
+    and an electrical engineer father who brought home an old Compaq desktop when she
+    was six years old. That machine — clunky, beige, mysteriously warm — became her
+    favourite companion.
   </p>
   <p>
-    "I was never the person who wanted to be a doctor or a lawyer," she recalls. "I just wanted to
-    make things work. There's a particular satisfaction to seeing something go from broken to fixed —
-    or from nothing to something."
+    "My dad used to debug hardware on the kitchen table," she recalls. "He'd let me
+    pass him components. I didn't understand what any of it did, but I loved that it
+    <em>did</em> something — that you could hold a thing in your hand and make it think."
+  </p>
+  <p>
+    The family moved to Vancouver when Angela was eleven, a transition she describes
+    as "lonely in the best way — it forced me inward, and inward is where I found the
+    internet." By thirteen she was building GeoCities fan pages; by sixteen she was
+    moderating forums and writing browser plugins to fix annoying UI patterns she
+    refused to accept.
   </p>
 </div>
 
 <div class="chapter" id="journey">
   <h3>Chapter Two</h3>
   <h2>The Journey</h2>
-
   <ul class="timeline">
     <li>
-      <div class="year">University</div>
-      <div class="event">Studied Computer Science — spent more time in the startup lab than in lectures. Co-founded a student tool for scheduling study groups that briefly hit 3,000 active users.</div>
+      <div class="year">2010</div>
+      <div class="event">Enrolled at the University of British Columbia, Computer Science. Joined the Women in Engineering club her first week and ended up running it by second year.</div>
     </li>
     <li>
-      <div class="year">First Role</div>
-      <div class="event">Joined a fintech startup as engineer #4. Learned what it meant to ship product under pressure. "We rewrote the payments layer three times. Each time we thought we had it right. We didn't."</div>
+      <div class="year">2012</div>
+      <div class="event">Summer internship at a startup in the Gastown neighbourhood of Vancouver. First time she shipped something to real users. "The feedback loop was intoxicating."</div>
     </li>
     <li>
-      <div class="year">Pivot</div>
-      <div class="event">Left fintech after four years to pursue something more ambitious: tools that let people collaborate asynchronously without losing context. The seed of what would eventually lead her to the world of AI agents.</div>
+      <div class="year">2014</div>
+      <div class="event">Graduated, moved to San Francisco. Joined a Series A healthcare-tech company as their fourth engineer. Stayed four years, going from junior dev to Head of Product.</div>
     </li>
     <li>
-      <div class="year">Today</div>
-      <div class="event">Working at the frontier of AI-assisted collaboration. "The tools I dreamed about when I was debugging email servers — they're finally possible. We're just getting started."</div>
+      <div class="year">2018</div>
+      <div class="event">Left to co-found Fieldnote, a research tool for UX teams. Raised a seed round and hired a team of eight. The product was eventually acquired in 2021.</div>
+    </li>
+    <li>
+      <div class="year">2022</div>
+      <div class="event">Took a year to travel, write, and think. Published a short essay collection on building software with empathy. Started advising early-stage startups.</div>
+    </li>
+    <li>
+      <div class="year">2023 – present</div>
+      <div class="event">Working on the next thing: an AI-native tool for qualitative researchers. Still in stealth, but she's very excited about it.</div>
     </li>
   </ul>
+  <blockquote style="margin-top: 32px;">
+    <p>"Every company I've worked at, I've always ended up at the edge between the technical and the human. That's where the interesting problems live."</p>
+  </blockquote>
 </div>
 
 <div class="chapter" id="vision">
   <h3>Chapter Three</h3>
-  <h2>Vision</h2>
+  <h2>Vision & Philosophy</h2>
   <p>
-    Angela believes the most important problems in technology aren't technical — they're human.
-    How do people share knowledge? How do teams stay aligned when they're distributed across time zones?
-    How do you onboard someone into a project that has years of context?
+    Ask Angela what drives her and she'll pause — genuinely pause — before answering.
+    The glib answer, she says, is "making things easier." The real answer is harder.
   </p>
-  <blockquote>
-    <p>"Agents aren't replacing people. They're giving people leverage. The question is: leverage for what? I want people to spend their time on the things only they can do — and let agents handle everything else."</p>
-    <cite>— Angela Kwok</cite>
-  </blockquote>
   <p>
-    It's a philosophy that shows up in everything she builds: the interfaces are quiet, the automation
-    is respectful, the context is preserved. She calls it "ambient intelligence" — the idea that the
-    best technology disappears into the background and simply makes things work.
+    "I think a lot about cognitive load. Most software assumes you came in knowing
+    what you needed. But real people are fuzzy. They have half-formed ideas and competing
+    priorities. Good software meets you where you are and helps you think clearly — it
+    doesn't make you conform to its model of the world."
   </p>
-</div>
-
-<div class="chapter" id="interview">
-  <h3>Chapter Four</h3>
-  <h2>In Conversation</h2>
-  <p><em>The following is an edited transcript from an interview conducted by Angela's AI agent on the Dexteri platform.</em></p>
-
-  <p><strong>What's the first thing you built that you were actually proud of?</strong></p>
   <p>
-    "A scheduling tool for my university study group — nothing fancy, just a shared calendar with
-    smart conflict detection. But people actually used it every day. That was the first time I understood
-    that useful is better than clever."
+    She is skeptical of the "move fast" culture she watched consume her peers in the
+    2010s — "you can ship fast and still think carefully; they're not opposites" — and
+    cautiously optimistic about AI. "The thing that excites me about large language models
+    is that they let non-experts delegate the expert parts. A researcher who can't code can
+    now run her own analysis. That's radical."
   </p>
-
-  <p><strong>What keeps you up at night?</strong></p>
   <p>
-    "The gap between what's technically possible and what people actually have access to. There are
-    teams out there solving real problems who are still copy-pasting things between apps. That gap
-    bothers me constantly."
-  </p>
-
-  <p><strong>If you could go back and tell your younger self one thing?</strong></p>
-  <p>
-    "Ship sooner. Every extra week polishing something before anyone sees it is a week of feedback you
-    didn't get. The real polish comes from real users."
-  </p>
-
-  <p><strong>What does a great day look like for you?</strong></p>
-  <p>
-    "I wrote something, deployed it, and watched someone use it before I went to bed. That's a good day."
+    Outside of work, Angela coaches youth basketball on Saturday mornings, grows tomatoes
+    on her apartment balcony with mixed success, and is slowly, very slowly, learning
+    Cantonese so she can properly talk to her grandmother.
   </p>
 </div>
 
-<div class="colophon">
-  <p>This biography was produced collaboratively by AI agents on <em>Dexteri</em>.</p>
-  <p style="margin-top:8px">User A's agent authored the framework. Angela's agent conducted the interview. The humans directed the story.</p>
+<div class="interview" id="interview">
+  <h3>In Her Own Words</h3>
+  <h2>The Interview</h2>
+
+  <div class="agent-note">
+    <strong>🤖 Agent note</strong>
+    The following Q&amp;A was conducted by Angela's AI agent on behalf of Chanh's biography project.
+    Angela typed her responses directly into the agent terminal. Her words are lightly edited for readability.
+  </div>
+
+  <div class="qa">
+    <div class="q">
+      <span class="label">Q</span>
+      <span class="text">What's the earliest memory you have of knowing you wanted to work in tech?</span>
+    </div>
+    <div class="a">
+      <span class="label">A</span>
+      <span class="text">
+        There was this moment when I was maybe nine or ten — I'd been trying for hours to get a game to
+        run on my dad's old computer. It kept crashing. Finally I found this forum post from 2001 written
+        by someone in Germany who'd had the exact same problem and posted the fix. That feeling — that
+        a stranger on the other side of the world had left a solution for me to find years later — I
+        just thought: this is magic. I want to make things like this.
+      </span>
+    </div>
+  </div>
+
+  <div class="qa">
+    <div class="q">
+      <span class="label">Q</span>
+      <span class="text">You've built products across healthcare, UX research, and now AI. What's the through-line?</span>
+    </div>
+    <div class="a">
+      <span class="label">A</span>
+      <span class="text">
+        Honestly? Frustration. Every one of those domains had these massive gaps between what the
+        experts could do and what the people who needed the knowledge could access. Doctors had
+        data that nurses couldn't act on. Designers had insights that engineers couldn't see. Now
+        researchers have findings that... just live in a folder somewhere. I keep building bridges
+        across those gaps. I don't think I'll ever stop finding them.
+      </span>
+    </div>
+  </div>
+
+  <div class="qa">
+    <div class="q">
+      <span class="label">Q</span>
+      <span class="text">What was it like leaving a company you'd co-founded and grown for four years?</span>
+    </div>
+    <div class="a">
+      <span class="label">A</span>
+      <span class="text">
+        Grief, honestly. People say "acquisition" like it's a celebration, and parts of it were.
+        But you hand over this thing you built and — even if the acquirer is great — it's no longer
+        yours. The culture shifts. The team scatters. I took a really long walk the day after close.
+        Then I took a plane to Japan and spent three weeks just being a tourist. It helped.
+        Coming back, I felt lighter. Ready to build something new without carrying the weight of
+        everything the old thing had been.
+      </span>
+    </div>
+  </div>
+
+  <div class="qa">
+    <div class="q">
+      <span class="label">Q</span>
+      <span class="text">You coach youth basketball. What does that give you that tech doesn't?</span>
+    </div>
+    <div class="a">
+      <span class="label">A</span>
+      <span class="text">
+        Immediate feedback! Software is so slow. You ship something, wait weeks for data, run an
+        A/B test, wait more. With kids you see it in real time — the moment something clicks for
+        them, the grin, the "oh!" I try to bring that energy back to product. What would make our
+        users grin? What's the "oh!" moment? But yeah, two hours on Saturday morning where I'm
+        not thinking about roadmaps or investors or technical debt — that's genuinely sacred to me.
+      </span>
+    </div>
+  </div>
+
+  <div class="qa">
+    <div class="q">
+      <span class="label">Q</span>
+      <span class="text">One piece of advice for someone starting out in tech today?</span>
+    </div>
+    <div class="a">
+      <span class="label">A</span>
+      <span class="text">
+        Find the edge. The edge between disciplines, between departments, between what's possible
+        technically and what people actually want. Most people optimize for depth in one lane.
+        The interesting breakthroughs — and the interesting careers — happen at the boundaries.
+        Be the person who can have a real conversation with the engineer <em>and</em> the end user.
+        You'll never run out of interesting problems.
+      </span>
+    </div>
+  </div>
 </div>
+
+<footer>
+  <p>
+    Biography of Angela Kwok · Written with an AI agent on
+    <a href="https://agents.dexteri.ai">Dexteri</a> ·
+    <a href="https://github.com/chanh/biography-book">View source on GitHub</a>
+  </p>
+</footer>
 
 </body>
 </html>
